@@ -1,0 +1,15 @@
+﻿services:
+  postgres:
+    image: postgres:16
+    container_name: onlineshop-db
+    environment:
+      POSTGRES_DB: onlineshop
+      POSTGRES_USER: devuser
+      POSTGRES_PASSWORD: devpass
+    ports:
+      - "5434:5432"
+    volumes:
+      - onlineshop-data:/var/lib/postgresql/data
+
+volumes:
+  onlineshop-data:
