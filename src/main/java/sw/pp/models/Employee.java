@@ -1,4 +1,4 @@
-﻿package sw.pp.models;
+package sw.pp.models;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
